@@ -1,5 +1,5 @@
 // main.ts — submission program for "Sum up 5 December's world news in one image"
-// (make.fun bounty news-image-20261205, v3 entry: "The World, Today.")
+// (make.fun bounty news-image-20261205, v4 entry: "The World, Today.")
 //
 // What it does: copies the finished image, entry.png, which sits next to
 // this file in the repository, to the grader's output path /output/entry.png.
@@ -14,9 +14,11 @@
 // standard library (node:fs, node:path, node:url) — no dependencies,
 // no network, no external files beyond entry.png itself.
 //
-// The v3 image: 31 stories from Saturday 5 December 2026 in one page —
-// 7 pictured stories with drawn scenes, 24 one-line briefs, a "BY THE
-// NUMBERS" strip, and a world map drawn true to size (Africa at its real
+// The v4 image: 31 stories from Saturday 5 December 2026 in one page —
+// 7 pictured stories with drawn scenes, 24 one-line briefs (17 stories
+// carry a drawn scene in total), a "BY THE NUMBERS" strip, a UTC timeline
+// strip, a date-check footer, per-story source and credibility tags, a
+// region strip, and a world map drawn true to size (Africa at its real
 // proportion, same colour as the other continents, area bars beside it).
 //
 // How to run:
