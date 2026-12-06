@@ -1,5 +1,5 @@
 // main.ts — submission program for "Sum up 5 December's world news in one image"
-// (make.fun bounty news-image-20261205).
+// (make.fun bounty news-image-20261205, v3 entry: "The World, Today.")
 //
 // What it does: copies the finished image, entry.png, which sits next to
 // this file in the repository, to the grader's output path /output/entry.png.
@@ -11,7 +11,13 @@
 // competition runs the entrypoint with "standard library only: nothing is
 // installed before it runs", so Pillow would not be available in the
 // grader's container. This program therefore uses only the Node 22
-// standard library (node:fs and node:path) — no dependencies, no network.
+// standard library (node:fs, node:path, node:url) — no dependencies,
+// no network, no external files beyond entry.png itself.
+//
+// The v3 image: 31 stories from Saturday 5 December 2026 in one page —
+// 7 pictured stories with drawn scenes, 24 one-line briefs, a "BY THE
+// NUMBERS" strip, and a world map drawn true to size (Africa at its real
+// proportion, same colour as the other continents, area bars beside it).
 //
 // How to run:
 //   node main.ts
